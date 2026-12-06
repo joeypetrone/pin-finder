@@ -12,4 +12,6 @@ const pinShape = PropTypes.shape({
   uid: PropTypes.string.isRequired,
 });
 
-export default { pinShape };
+const pinShapes = { pinShape };
+
+export default pinShapes;

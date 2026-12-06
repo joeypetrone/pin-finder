@@ -4,4 +4,6 @@ import 'firebase/compat/auth';
 
 const getUid = () => firebase.auth().currentUser.uid;
 
-export default { getUid };
+const authData = { getUid };
+
+export default authData;
