@@ -20,17 +20,19 @@
     "start": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "lint": "eslint src --ext .js,.jsx",
+    "lint": "eslint src",
     "deploy": "npm run build && firebase deploy --only hosting",
     "test:rules": "firebase emulators:exec --only database \"node test/database.rules.test.mjs\"",
     "deploy:rules": "firebase deploy --only database"
   },
   "devDependencies": {
+    "@eslint/js": "^9.39.5",
     "@vitejs/plugin-react": "^6.3.0",
-    "eslint": "^8.57.1",
-    "eslint-config-airbnb-base": "^15.0.0",
-    "eslint-config-react-app": "^7.0.1",
+    "eslint": "^9.39.5",
     "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
     "sass": "^1.108.2",
     "vite": "^8.3.8"
   },
