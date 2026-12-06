@@ -79,7 +79,6 @@ class NewPin extends React.Component {
   savePin = (e) => {
     e.preventDefault();
     const { propertyId } = this.props.match.params;
-    console.log('propertyId', propertyId);
 
     const {
       pinName,

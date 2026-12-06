@@ -13,4 +13,6 @@ const propertyShape = PropTypes.shape({
   uid: PropTypes.string.isRequired,
 });
 
-export default { propertyShape };
+const propertyShapes = { propertyShape };
+
+export default propertyShapes;

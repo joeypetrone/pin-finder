@@ -49,7 +49,7 @@ const deletePin = (pinId) => axios.delete(`${baseUrl}/pins/${pinId}.json`);
 
 const putPin = (pinId, updatedPin) => axios.put(`${baseUrl}/pins/${pinId}.json`, updatedPin);
 
-export default {
+const pinData = {
   getPinsByPropertyId,
   getAllPinTypes,
   getPinType,
@@ -58,3 +58,5 @@ export default {
   deletePin,
   putPin,
 };
+
+export default pinData;

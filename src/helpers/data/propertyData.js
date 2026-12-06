@@ -28,10 +28,12 @@ const deleteProperty = (propertyId) => axios.delete(`${baseUrl}/properties/${pro
 
 const putProperty = (propertyId, updatedProperty) => axios.put(`${baseUrl}/properties/${propertyId}.json`, updatedProperty);
 
-export default {
+const propertyData = {
   getPropertiesByUid,
   getSingleProperty,
   postProperty,
   deleteProperty,
   putProperty,
 };
+
+export default propertyData;
